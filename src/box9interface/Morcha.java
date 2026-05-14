@@ -2,6 +2,7 @@ package box9interface;
 
 interface Raaz {
 	public static final int n=100;
+	//private int g=12;
 	int m=500;
 	public abstract void kill();
 
